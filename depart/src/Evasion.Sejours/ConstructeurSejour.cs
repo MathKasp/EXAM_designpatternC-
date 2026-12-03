@@ -55,5 +55,16 @@ public class ConstructeurSejour
         return this;
     }
 
-    public Sejour Construire() => throw new NotImplementedException();
+    public Sejour Construire()
+    {
+        if (string.IsNullOrEmpty(_destination))
+            throw new InvalidOperationException("La destination n'est pas renseignée.");
+        if (_depart is null || _retour is null)
+            throw new InvalidOperationException("Les dates du séjour sont manquantes.");
+        if (_retour <= _depart)
+            throw new InvalidOperationException("La date de retour doit être postérieure à celle de départ.");
+
+        return new Sejour(_destination, _depart.Value, _retour.Value, _voyageurs,
+            _hotel, _prixNuit, _prixTransport, _assurance);
+    }
 }
