@@ -197,3 +197,4 @@ C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\tests\E
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\tests\Evasion.Hebergement.Tests\obj\Debug\net10.0\Evasion.Hebergement.Tests.pdb
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\tests\Evasion.Hebergement.Tests\obj\Debug\net10.0\Evasion.Hebergement.Tests.genruntimeconfig.cache
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\tests\Evasion.Hebergement.Tests\obj\Debug\net10.0\ref\Evasion.Hebergement.Tests.dll
+C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\tests\Evasion.Hebergement.Tests\obj\Debug\net10.0\Evasion.Hebergement.Tests.sourcelink.json
