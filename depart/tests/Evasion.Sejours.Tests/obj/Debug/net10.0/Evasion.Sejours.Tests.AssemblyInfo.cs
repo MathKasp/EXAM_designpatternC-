@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Evasion.Sejours.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e746c0c7c8331d1d481120bb9e3b3f0b4a9d9eae")]
 [assembly: System.Reflection.AssemblyProductAttribute("Evasion.Sejours.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Evasion.Sejours.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
