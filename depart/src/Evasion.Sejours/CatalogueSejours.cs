@@ -4,6 +4,12 @@ namespace Evasion.Sejours;
 // constructeur qu'elle reçoit.
 public static class CatalogueSejours
 {
-    public static Sejour WeekEndARome(ConstructeurSejour constructeur, DateOnly vendredi) =>
-        throw new NotImplementedException();
+    public static Sejour WeekEndARome(ConstructeurSejour constructeur, DateOnly vendredi) => constructeur
+    .Vers("Rome")
+    .Du(vendredi, vendredi.AddDays(2))
+    .Pour(2)
+    .AvecHotel("Albergo Roma", 120m)
+    .AvecTransport(150m)
+    .AvecAssurance()
+    .Construire();
 }
