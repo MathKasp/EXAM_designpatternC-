@@ -45,3 +45,11 @@ public class GuichetTrain : ServiceReservation
         return new ReservationTrain(destination, voyageurs);
     }
 }
+
+public class GuichetFerry : ServiceReservation
+{
+    protected override IReservation CreerReservation(string destination, int voyageurs)
+    {
+        return new ReservationFerry(destination, voyageurs);
+    }
+}
