@@ -20,3 +20,4 @@ C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\src\Eva
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\src\Evasion.Reservations\obj\Debug\net10.0\refint\Evasion.Reservations.dll
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\src\Evasion.Reservations\obj\Debug\net10.0\Evasion.Reservations.pdb
 C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\src\Evasion.Reservations\obj\Debug\net10.0\ref\Evasion.Reservations.dll
+C:\Users\mathk\OneDrive\Bureau\Boulot\ESI\Design_PatternC#\depart\depart\src\Evasion.Reservations\obj\Debug\net10.0\Evasion.Reservations.sourcelink.json
